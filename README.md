@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/sanainamadr/Leetcode/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/sanainamadr/Leetcode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/sanainamadr/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0162-find-peak-element](https://github.com/sanainamadr/Leetcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanainamadr/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0560-subarray-sum-equals-k](https://github.com/sanainamadr/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/sanainamadr/Leetcode/tree/master/0561-array-partition) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/sanainamadr/Leetcode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanainamadr/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sanainamadr/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sanainamadr/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
